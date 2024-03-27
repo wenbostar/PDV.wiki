@@ -12,11 +12,13 @@
 
 #### Step 4: select a spectrum prediction model to use:
 Precursor charge setting is not needed to change in most cases.
+
 <img width="80%" alt="image" src="https://github.com/wenbostar/PDV/assets/5302110/c02809e8-79de-4103-8fa7-55a1a5e55441">
 
 #### Step 5: A mirror plot will be shown after click the "Submit" button:
 
 The top panel in the plot shows the observed spectrum while the bottom panel shows the predicted spectrum using the model selected in step 4.
+
 <img width="80%" alt="image" src="https://github.com/wenbostar/PDV/assets/5302110/4724b0fe-bf62-40da-87b4-dceceb53acd3">
 
 #### Step 6 (optional): Export the mirror plot in PNG, TIFF or PDF format:
