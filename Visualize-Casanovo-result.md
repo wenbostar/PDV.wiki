@@ -1,6 +1,6 @@
 #### Input files
 
-Two files are needed: the MS/MS data in **MGF** format and the denovo result in **mzTab** format. For example:
+Two files are needed: the MS/MS data in **MGF** or **mzML** format and the denovo result in **mzTab** format. For example:
 
 ```
 b1906_293T_proteinID_01A_QE3_122212.mgf
@@ -15,7 +15,7 @@ dda.mztab
 
 <img width="60%" alt="image" src="https://github.com/wenbostar/PDV/assets/5302110/b9dd663a-8472-467e-8410-212d24fc9d2b">
 
-##### Load MS/MS data (.mgf) and identification result (.mztab):
+##### Load MS/MS data (.mgf or .mzML, multiple files are supported) and identification result (.mztab):
 
 <img width="60%" alt="image" src="https://github.com/wenbostar/PDV/assets/5302110/021653a6-68da-433b-b1bb-8086586a469f">
 
