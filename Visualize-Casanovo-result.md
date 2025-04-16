@@ -1,6 +1,6 @@
 #### Input files
 
-Two files are needed: the MS/MS data in **MGF** or **mzML** format and the denovo result in **mzTab** format. For example:
+Two types of files are needed: the MS/MS data in **MGF** or **mzML** format and the denovo result in **mzTab** format. For example:
 
 ```
 b1906_293T_proteinID_01A_QE3_122212.mgf
